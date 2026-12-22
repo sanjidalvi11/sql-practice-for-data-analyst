@@ -1,102 +1,80 @@
-📊 SQL Data Analysis Project
-📌 Project Overview
+# 📊 SQL Data Analysis Project
 
-This project focuses on using SQL to extract, analyze, and interpret data from a relational database.
-It is designed for Data Analytics / Data Analyst fresher-level portfolio projects and demonstrates practical SQL skills applied to real-world business questions.
+## 📌 Project Overview
 
-🛠️ Tools & Technologies
+This project focuses on using SQL to extract, analyze, and interpret data from a relational database. It is designed for Data Analytics / Data Analyst fresher-level portfolio projects and demonstrates practical SQL skills applied to real-world business questions.
 
-Database: MySQL
+## 🛠️ Tools & Technologies
 
-Language: SQL
+- Database: MySQL
+- Language: SQL
+- Tool: MySQL Workbench
+- Datasets: Maven Movies (DVD rental) and Hospital sample datasets
 
-Tool: MySQL Workbench
+## 📂 Project Structure
 
-Dataset: Sample Business / DVD Rental Dataset
+All files are in the root of this repository:
 
-📂 Project Structure
-SQL-Data-Analysis-Project/
-│
-├── queries/
-│   ├── basic_queries.sql
-│   ├── joins.sql
-│   ├── aggregations.sql
-│   └── subqueries.sql
-│
-├── dataset/
-│   └── database_schema.sql
-│
+```text
+sql-practice-for-data-analyst/
+├── create_mavenmovies.sql
+├── Maven Movies SQL Analysis Queries
+├── SQL Analysis – Maven Movies Dataset
+├── create_hospital_db.sql
+├── hospital_analytics_questions.sql
+├── Hospital Dataset analysis
+├── Maven Hospital analyze
 └── README.md
+```
 
-🎯 Project Objectives
+## 🎯 Project Objectives
 
-Practice basic to advanced SQL concepts
+- Practice basic to advanced SQL concepts
+- Perform data analysis to answer business-related questions
+- Build a strong SQL portfolio project for job applications
 
-Perform data analysis to answer business-related questions
+## 🧠 SQL Concepts Covered
 
-Build a strong SQL portfolio project for job applications
+- SELECT, WHERE
+- ORDER BY, GROUP BY
+- HAVING clause
+- JOINs (INNER, LEFT, RIGHT)
+- Aggregate Functions (COUNT, SUM, AVG)
+- Subqueries
+- Aliases
 
-🧠 SQL Concepts Covered
+## 📊 Business Questions Solved
 
-SELECT, WHERE
+- How many inventory items are available in each store?
+- Who are the top customers based on total rentals?
+- Which film categories generate the most rentals?
+- How many total rentals occurred each year?
 
-ORDER BY, GROUP BY
+## 🧪 Sample SQL Query
 
-HAVING clause
+```sql
+SELECT c.customer_id, CONCAT(c.first_name, ' ', c.last_name) AS customer_name, COUNT(r.rental_id) AS total_rentals FROM customer c JOIN rental r ON c.customer_id = r.customer_id GROUP BY c.customer_id, customer_name ORDER BY total_rentals DESC;
+```
 
-JOINs (INNER, LEFT, RIGHT)
+## 📈 Key Insights
 
-Aggregate Functions (COUNT, SUM, AVG)
+- Identified high-value customers based on rental frequency
+- Analyzed inventory distribution across stores
+- Evaluated customer behavior and rental trends over time
 
-Subqueries
+## 🚀 How to Run the Project
 
-Aliases
+1. Open MySQL Workbench
+2. Run `create_mavenmovies.sql` to create the Maven Movies database, and/or `create_hospital_db.sql` to create the Hospital database
+3. Run the analysis queries in the files listed under Project Structure above (for example `hospital_analytics_questions.sql`)
+4. Review and analyze the query results
 
-📊 Business Questions Solved
+## 👤 Author
 
-How many inventory items are available in each store?
+- Name: Sanjid Alvi
+- Role: Aspiring Data Analyst
+- Skills: SQL, Excel, Power BI, Python
 
-Who are the top customers based on total rentals?
-
-Which film categories generate the most rentals?
-
-How many total rentals occurred each year?
-
-🧪 Sample SQL Query
-SELECT 
-    c.customer_id,
-    CONCAT(c.first_name, ' ', c.last_name) AS customer_name,
-    COUNT(r.rental_id) AS total_rentals
-FROM customer c
-JOIN rental r
-ON c.customer_id = r.customer_id
-GROUP BY c.customer_id
-ORDER BY total_rentals DESC;
-
-📈 Key Insights
-
-Identified high-value customers based on rental frequency
-
-Analyzed inventory distribution across stores
-
-Evaluated customer behavior and rental trends over time
-
-🚀 How to Run the Project
-
-Open MySQL Workbench
-
-Import the database schema from the dataset folder
-
-Execute SQL files from the queries folder
-
-Review and analyze the query results
-
-👤 Author
-
-Name: Alvi
-Role: Aspiring Data Analyst
-Skills: SQL, Excel, Power BI, Python
-
-⭐ Note
+## ⭐ Note
 
 This project is created for learning and portfolio purposes.
