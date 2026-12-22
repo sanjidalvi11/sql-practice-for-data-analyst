@@ -18,12 +18,12 @@ All files are in the root of this repository:
 ```text
 sql-practice-for-data-analyst/
 ├── create_mavenmovies.sql
-├── Maven Movies SQL Analysis Queries
-├── SQL Analysis – Maven Movies Dataset
+├── Maven Movies SQL Analysis Queries.sql
+├── SQL Analysis - Maven Movies Dataset.md
 ├── create_hospital_db.sql
 ├── hospital_analytics_questions.sql
-├── Hospital Dataset analysis
-├── Maven Hospital analyze
+├── Hospital Dataset Analysis.sql
+├── Maven Hospital Analysis.md
 └── README.md
 ```
 
